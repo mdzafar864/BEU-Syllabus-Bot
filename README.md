@@ -428,6 +428,4 @@ Licensed under the **MIT License**.
   <a href="https://github.com/mdzafar864">🐙 GitHub</a>
 </p>
 
-<p align="center">
-  © 2026 <strong>MZ Tech Solutions</strong> · Developed by <strong>Md Zafar</strong>
-</p>
+<p align="center">© 2026 MZ Tech Solutions. <b>All Rights Reserved.</b></p>
