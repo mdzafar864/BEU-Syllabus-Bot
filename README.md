@@ -429,5 +429,5 @@ Licensed under the **MIT License**.
 </p>
 
 <p align="center">
-  © 2026 <strong>BEU Syllabus Bot</strong> · Developed by <strong>Md Zafar</strong>
+  © 2026 <strong>MZ Tech Solutions</strong> · Developed by <strong>Md Zafar</strong>
 </p>
